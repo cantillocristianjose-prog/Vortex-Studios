@@ -13,7 +13,7 @@ def index() -> rx.Component:
                 index_info(),
                 width="100%",
             ),
-            max_width=styles.MAX_WIDTH,
+            max_width="1200px",
             width="100%",
             margin_y=Size.BIG.value,
             margin_x="auto",
