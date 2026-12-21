@@ -28,6 +28,11 @@ class Spacing(Enum):
     VERY_BIG = "9"
 
 
+STLYLESHEET = {
+    "https://fonts.googleapis.com/css2?family=Outfit:wght@400&display=swap",
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400&display=swap"
+}
+
 BASE_STYLE = {
         rx.button: {
         "padding": Size.LARGE.value,

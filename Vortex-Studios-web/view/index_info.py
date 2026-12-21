@@ -1,4 +1,5 @@
 import reflex as rx
+import styles.styles as styles
 from styles.colors import Color, TextColor
 from styles.styles import Size,Spacing
 
@@ -17,7 +18,7 @@ def index_info() -> rx.Component:
             construir mundos y dar espacio al talento creativo.
             Nuestro objetivo es crecer proyecto a proyecto, reuniendo personas con ganas de aprender, 
             crear y aportar desde diferentes áreas de la producción.""",
-            color=TextColor.BODY.value)
+            color=TextColor.BODY.value),
         ),
         rx.vstack(
             rx.text("""Un espacio independiente para desarrollar proyectos audiovisuales 
@@ -27,48 +28,38 @@ def index_info() -> rx.Component:
                     color=TextColor.BODY.value),
             rx.grid(
                 rx.card(
-                    rx.text("01",color=Color.PRIMARY.value, 
-                            as_="span",
-                            weight="bold",
-                            size=Spacing.MEDIUM_BIG.value
-                    ),
+                    rx.text("01", color=Color.PRIMARY.value, as_="span", weight="bold", size=Spacing.MEDIUM_BIG.value),
                     rx.text("Historias originales"),
-                    padding=Size.BIG.value
+                    padding=Size.DEFAULT.value,
+                    min_width="0",
                 ),
                 rx.card(
-                    rx.text("02",color=Color.PRIMARY.value, 
-                            as_="span",
-                            weight="bold",
-                            size=Spacing.MEDIUM_BIG.value
-                    ),
+                    rx.text("02", color=Color.PRIMARY.value, as_="span", weight="bold", size=Spacing.MEDIUM_BIG.value),
                     rx.text("Trabajo colaborativo"),
-                    padding=Size.BIG.value
+                    padding=Size.DEFAULT.value,
+                    min_width="0",
                 ),
                 rx.card(
-                    rx.text("03",color=Color.PRIMARY.value, 
-                            as_="span",
-                            weight="bold",
-                            size=Spacing.MEDIUM_BIG.value
-                    ),
+                    rx.text("03", color=Color.PRIMARY.value, as_="span", weight="bold", size=Spacing.MEDIUM_BIG.value),
                     rx.text("Visión cinematográfica"),
-                    padding=Size.BIG.value
+                    padding=Size.DEFAULT.value,
+                    min_width="0",
                 ),
                 rx.card(
-                    rx.text("04",color=Color.PRIMARY.value,
-                            as_="span",
-                            weight="bold",
-                            size=Spacing.MEDIUM_BIG.value
-                    ),
+                    rx.text("04", color=Color.PRIMARY.value, as_="span", weight="bold", size=Spacing.MEDIUM_BIG.value),
                     rx.text("Talento emergente"),
-                    padding=Size.BIG.value
+                    padding=Size.DEFAULT.value,
+                    min_width="0",
                 ),
                 width="100%",
                 spacing=Spacing.SMALL.value,
                 columns={"initial": "1", "sm": "2"},
+                style={"grid_template_columns": rx.breakpoints(initial="1fr", sm="repeat(2, minmax(0, 1fr))")},
             )
         ),
+        columns={"initial": "1", "sm": "2"},
         align="center",
+        justify="between",
         spacing=Spacing.BIG.value,
         width="100%",
-        columns={"initial": "1", "sm": "2"},
     )
