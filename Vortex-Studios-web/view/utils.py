@@ -13,7 +13,7 @@ _meta = [
 #Index
 
 index_title = "VORTEX STUDIOS | Productora Audiovisual en Colombia"
-index_descripcion = "Informacion del proyecto"
+index_descripcion = "Informacion general"
 
 index_meta = [
     {"name": "og:title", "content": index_title},
@@ -21,3 +21,14 @@ index_meta = [
 ]
 
 index_meta.extend(_meta)
+
+#Proyectos
+proyecto_title = "VORTEX STUDIOS | Proyectos"
+proyecto_descripcion = "Informacion de los proyectos"
+
+proyecto_meta = [
+    {"name": "og:title", "content": proyecto_title},
+    {"name": "og:description", "content": proyecto_descripcion}
+]
+
+proyecto_meta.extend(_meta)

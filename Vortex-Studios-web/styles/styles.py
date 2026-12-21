@@ -15,6 +15,7 @@ class Size(Enum):
     DEFAULT = "1em"
     LARGE = "1.5em"
     BIG = "2em"
+    MEDIUM_BIG = "3em"
     VERY_BIG = "4em"
 
 class Spacing(Enum):
@@ -53,3 +54,20 @@ BASE_STYLE = {
         "_hover": {}
     }
 }
+
+text_red_style = dict(
+    color=Color.PRIMARY.value,
+    font_weight= "bold"
+)
+
+title_style = dict(
+    color=TextColor.HEADER.value,
+    font_size=Size.MEDIUM_BIG.value,
+    font_family=Font.TITLE.value,
+)
+
+subtitle_style = dict(
+    color=TextColor.HEADER.value,
+    size=Spacing.BIG.value,
+    font_family=Font.TITLE.value,
+)

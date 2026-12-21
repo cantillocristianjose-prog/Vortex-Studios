@@ -5,9 +5,11 @@ from styles.styles import Size,Spacing
 from view.index_info import index_info
 from components.footer import footer
 from styles.colors import TextColor, Color
+from routers import Route
 import view.utils as utils
 
 @rx.page(
+    route=Route.INDEX.value,
     title=utils.index_title,
     description=utils.index_descripcion,
     image=utils.preview,

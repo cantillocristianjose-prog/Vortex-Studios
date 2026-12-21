@@ -7,12 +7,11 @@ from styles.fonts import Font
 def index_info() -> rx.Component:
     return rx.grid(
         rx.vstack(
-            rx.text("01 / Quienes somos", color=Color.PRIMARY.value),
+            rx.text("01 / Quienes somos",
+                    style=styles.text_red_style),
             rx.text(
                 "Crear. Contar. Dejar huella.",
-                color=TextColor.HEADER.value,
-                size=Spacing.VERY_BIG.value,
-                font_family=Font.TITLE.value,
+                style=styles.title_style
             ),
             rx.text(rx.text.strong("VORTEX STUDIOS", color=TextColor.HEADER.value),"""
             es una iniciativa de producción audiovisual independiente enfocada en 
@@ -73,7 +72,6 @@ def index_info() -> rx.Component:
                 width="100%",
                 spacing=Spacing.SMALL.value,
                 columns={"initial": "1", "sm": "2"},
-                style={"grid_template_columns": rx.breakpoints(initial="1fr", sm="repeat(2, minmax(0, 1fr))")},
             )
         ),
         columns={"initial": "1", "sm": "2"},

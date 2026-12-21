@@ -8,16 +8,18 @@ from routers import Route
 def navbar() -> rx.Component:
     return rx.hstack(
         rx.link(
+
             rx.image(src="/images/Vortex_Studio.png",
                     alt="Vortex Studios image",
                     width="150px",height="35px"),
-                    hfref=Route.INDEX.value
+            href=Route.INDEX.value
         ),
         rx.grid(
             rx.link(
                 rx.button(
                     rx.text("Inicio",color=TextColor.HEADER.value),
                     color=Color.PRIMARY.value,
+                    
                 ),
                 href=Route.INDEX.value
             ),
