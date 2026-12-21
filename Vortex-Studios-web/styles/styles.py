@@ -62,12 +62,13 @@ text_red_style = dict(
 
 title_style = dict(
     color=TextColor.HEADER.value,
-    font_size=Size.MEDIUM_BIG.value,
+    font_size=Size.VERY_BIG.value,
     font_family=Font.TITLE.value,
+    line_height="1.1",
 )
 
 subtitle_style = dict(
     color=TextColor.HEADER.value,
-    size=Spacing.BIG.value,
+    size=Spacing.MEDIUM_BIG.value,
     font_family=Font.TITLE.value,
 )
