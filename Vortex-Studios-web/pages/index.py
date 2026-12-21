@@ -4,6 +4,15 @@ from components.navbar import navbar
 from styles.styles import Size,Spacing
 from view.index_info import index_info
 from components.footer import footer
+from styles.colors import TextColor, Color
+import view.utils as utils
+
+@rx.page(
+    title=utils.index_title,
+    description=utils.index_descripcion,
+    image=utils.preview,
+    meta=utils.index_meta,
+)
 
 def index() -> rx.Component:
     return rx.box(
@@ -22,5 +31,5 @@ def index() -> rx.Component:
         footer(),
         display="flex",
         flex_direction="column",
-        min_height="100vh",
+        min_height="100vh"
     )

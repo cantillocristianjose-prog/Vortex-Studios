@@ -2,6 +2,7 @@ import reflex as rx
 import styles.styles as styles
 from styles.colors import Color, TextColor
 from styles.styles import Size,Spacing
+from styles.fonts import Font
 
 def index_info() -> rx.Component:
     return rx.grid(
@@ -11,6 +12,7 @@ def index_info() -> rx.Component:
                 "Crear. Contar. Dejar huella.",
                 color=TextColor.HEADER.value,
                 size=Spacing.VERY_BIG.value,
+                font_family=Font.TITLE.value,
             ),
             rx.text(rx.text.strong("VORTEX STUDIOS", color=TextColor.HEADER.value),"""
             es una iniciativa de producción audiovisual independiente enfocada en 
@@ -19,6 +21,23 @@ def index_info() -> rx.Component:
             Nuestro objetivo es crecer proyecto a proyecto, reuniendo personas con ganas de aprender, 
             crear y aportar desde diferentes áreas de la producción.""",
             color=TextColor.BODY.value),
+            rx.hstack(
+                rx.box(
+                    width="4px",
+                    align_self="stretch",
+                    flex_shrink="0",
+                    bg=Color.PRIMARY.value,
+                    border_radius="2px",
+                ),
+                rx.text(
+                    "No necesitas una gran industria para empezar a contar una gran historia.",
+                    size=Spacing.MEDIUM_BIG.value,
+                    color=TextColor.HEADER.value,
+                ),
+                align="stretch",
+                spacing="4",
+                margin_top="16px",
+            ),
         ),
         rx.vstack(
             rx.text("""Un espacio independiente para desarrollar proyectos audiovisuales 
@@ -30,25 +49,25 @@ def index_info() -> rx.Component:
                 rx.card(
                     rx.text("01", color=Color.PRIMARY.value, as_="span", weight="bold", size=Spacing.MEDIUM_BIG.value),
                     rx.text("Historias originales"),
-                    padding=Size.DEFAULT.value,
+                    padding=Size.LARGE.value,
                     min_width="0",
                 ),
                 rx.card(
                     rx.text("02", color=Color.PRIMARY.value, as_="span", weight="bold", size=Spacing.MEDIUM_BIG.value),
                     rx.text("Trabajo colaborativo"),
-                    padding=Size.DEFAULT.value,
+                    padding=Size.LARGE.value,
                     min_width="0",
                 ),
                 rx.card(
                     rx.text("03", color=Color.PRIMARY.value, as_="span", weight="bold", size=Spacing.MEDIUM_BIG.value),
                     rx.text("Visión cinematográfica"),
-                    padding=Size.DEFAULT.value,
+                    padding=Size.LARGE.value,
                     min_width="0",
                 ),
                 rx.card(
                     rx.text("04", color=Color.PRIMARY.value, as_="span", weight="bold", size=Spacing.MEDIUM_BIG.value),
                     rx.text("Talento emergente"),
-                    padding=Size.DEFAULT.value,
+                    padding=Size.LARGE.value,
                     min_width="0",
                 ),
                 width="100%",

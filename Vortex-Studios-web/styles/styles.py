@@ -2,6 +2,7 @@ import reflex as rx
 from styles.colors import Color
 from styles.colors import TextColor
 from enum import Enum
+from styles.fonts import Font
 
 #Constantes
 MAX_WIDTH = "600px"
@@ -30,10 +31,12 @@ class Spacing(Enum):
 
 STLYLESHEET = {
     "https://fonts.googleapis.com/css2?family=Outfit:wght@400&display=swap",
-    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400&display=swap"
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap"
 }
 
 BASE_STYLE = {
+        "font_family": Font.DEFAULT.value,
+        "background_color": Color.BACKGROUND.value,
         rx.button: {
         "padding": Size.LARGE.value,
         "border_radius": Size.DEFAULT.value,
