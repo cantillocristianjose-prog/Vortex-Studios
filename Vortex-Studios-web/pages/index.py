@@ -19,5 +19,8 @@ def index() -> rx.Component:
             margin_x="auto",
             padding=Size.BIG.value,
         ),
-        footer()
+        footer(),
+        display="flex",
+        flex_direction="column",
+        min_height="100vh",
     )

@@ -20,4 +20,6 @@ def footer() -> rx.Component:
         direction="row",
         align="center",
         justify="center",
+        margin_top="auto",   # lo manda al fondo
+        width="100%",
     )
