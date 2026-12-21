@@ -8,8 +8,7 @@ from routers import Route
 def navbar() -> rx.Component:
     return rx.hstack(
         rx.link(
-
-            rx.image(src="/images/Vortex_Studio.png",
+            rx.image(src="/images/Vortex_Studios_FF.png",
                     alt="Vortex Studios image",
                     width="150px",height="35px"),
             href=Route.INDEX.value

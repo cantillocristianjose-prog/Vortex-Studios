@@ -32,3 +32,14 @@ proyecto_meta = [
 ]
 
 proyecto_meta.extend(_meta)
+
+#Participa
+participa_title = "VORTEX STUDIOS | Paticipa"
+participa_descripcion = "Informacion de personal que nesecitamos"
+
+participa_meta = [
+    {"name": "og:title", "content": participa_title},
+    {"name": "og:description", "content": participa_descripcion}
+]
+
+participa_meta.extend(_meta)

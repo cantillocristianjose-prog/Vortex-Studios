@@ -55,6 +55,10 @@ BASE_STYLE = {
     }
 }
 
+text_buttom = dict(
+    font_family=Font.DEFAULT.value,
+)
+
 text_red_style = dict(
     color=Color.PRIMARY.value,
     font_weight= "bold"

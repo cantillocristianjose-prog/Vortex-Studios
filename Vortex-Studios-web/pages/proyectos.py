@@ -10,7 +10,10 @@ import view.utils as utils
 
 @rx.page(
     route=Route.PROYECTOS.value,
-
+    title=utils.proyecto_title,
+    description=utils.proyecto_descripcion,
+    image=utils.preview,
+    meta=utils.proyecto_meta,
 )
 
 def proyectos() -> rx.Component:

@@ -50,5 +50,4 @@ def proyectos_info() -> rx.Component:
             justify="between",
             spacing=Spacing.SMALL.value,
             width="100%",                               
-            padding_y=Size.VERY_BIG.value
         )
