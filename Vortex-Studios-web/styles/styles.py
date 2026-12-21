@@ -69,6 +69,7 @@ title_style = dict(
 
 subtitle_style = dict(
     color=TextColor.HEADER.value,
-    size=Spacing.MEDIUM_BIG.value,
+    font_size=Size.MEDIUM_BIG.value,
     font_family=Font.TITLE.value,
+    line_height="1.1",
 )

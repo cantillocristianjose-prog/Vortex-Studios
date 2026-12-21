@@ -14,7 +14,7 @@ def navbar() -> rx.Component:
                     width="150px",height="35px"),
             href=Route.INDEX.value
         ),
-        rx.grid(
+        rx.flex(
             rx.link(
                 rx.button(
                     rx.text("Inicio",color=TextColor.HEADER.value),
@@ -46,8 +46,8 @@ def navbar() -> rx.Component:
                 ),
                 href=Route.CONTACTO.value
             ),
-            spacing=Spacing.ZERO.value,
-            columns={"initial": "2", "sm": "4"},
+            spacing=Spacing.MEDIUM_SMALL.value,
+            wrap="wrap",
         ),
         rx.spacer(),
         position="sticky",
