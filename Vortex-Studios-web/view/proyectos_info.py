@@ -3,18 +3,32 @@ import styles.styles as styles
 from styles.styles import Size,Spacing
 from styles.colors import TextColor, Color
 from components.link_button import link_button
+from components.loading_overlay import loading_overlay
 
+class State(rx.State):
+    loading: bool = True
+
+    @rx.event
+    async def cargar(self):
+        # aquí iría tu carga real (datos, API, etc.)
+        import asyncio
+        await asyncio.sleep(2)
+        self.loading = False
 
 def proyectos_info() -> rx.Component:
         return rx.grid(
-            rx.vstack(
-                rx.text("02 / En desarrollo",
-                        align="left",
-                        style=styles.text_red_style),
-                rx.text("Un mundo al borde del final.",
-                        style=styles.title_style),
-                rx.image(src="/images/poster_conceptual_desarrollo.png"),
-            ),
+             loading_overlay(
+                rx.vstack(
+                        rx.text("02 / En desarrollo",
+                                align="left",
+                                style=styles.text_red_style),
+                        rx.text("Un mundo al borde del final.",
+                                style=styles.title_style),
+                        rx.image(src="/images/poster_conceptual_desarrollo.png"),
+                ),
+                loading=State.loading,
+                width="100%"
+             ),
             rx.vstack(
                 rx.text("Proyecto cinematográfico",
                         style=styles.text_red_style,
