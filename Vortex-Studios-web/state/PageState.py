@@ -5,6 +5,12 @@ import reflex as rx
 class PageState(rx.State):
     paginas_cargadas: list[str] = []      # rutas que ya cargaron en esta sesión
 
+    snow: bool = False
+
+    @rx.event
+    def toggle_snow(self):                 # <- nuevo
+        self.snow = not self.snow
+
     @rx.var
     def loading(self) -> bool:
         # True solo si la página actual todavía no ha cargado
