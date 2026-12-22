@@ -10,7 +10,7 @@ def participa_info() -> rx.Component:
     return rx.grid(
         loading_overlay(
             rx.text("03 / Forma parte",style=styles.text_red_style),
-            rx.text("Tu talento puede ser parte de esto.", style=styles.title_style),
+            rx.text("Tu talento puede ser parte de esto.", style=styles.title_style,padding_y="10px"),
             rx.grid(
                 cards("01 / ELENCO", 
                     "Actores y extras",
