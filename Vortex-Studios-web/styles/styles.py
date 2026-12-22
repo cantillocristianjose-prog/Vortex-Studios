@@ -64,6 +64,10 @@ text_red_style = dict(
     font_weight= "bold"
 )
 
+text_body_style = dict(
+    color=TextColor.BODY.value
+)
+
 title_style = dict(
     color=TextColor.HEADER.value,
     font_size=Size.VERY_BIG.value,

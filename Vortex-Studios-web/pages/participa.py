@@ -5,7 +5,7 @@ from styles.styles import Size,Spacing
 from components.footer import footer
 from styles.colors import TextColor, Color
 from routers import Route
-from view.proyectos_info import proyectos_info
+from view.participa_info import participa_info
 import view.utils as utils
 
 @rx.page(
@@ -20,6 +20,7 @@ def participa() -> rx.Component:
     return rx.box(
         navbar(),
         rx.center(
+            participa_info(),
             max_width="1200px",
             width="100%",
             margin_y=Size.BIG.value,

@@ -8,5 +8,5 @@ class Color(Enum):
 
 class TextColor(Enum):
     HEADER = "#FFFFFF"
-    BODY =  "#DCDADA5C"
-    FOOTER = "#9CA3AF"
+    BODY =  "#AAA3A2"
+    FOOTER = "#817B7B"
