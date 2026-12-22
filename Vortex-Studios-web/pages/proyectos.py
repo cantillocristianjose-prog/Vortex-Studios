@@ -6,6 +6,7 @@ from components.footer import footer
 from styles.colors import TextColor, Color
 from routers import Route
 from view.proyectos_info import proyectos_info
+from state.PageState import PageState
 import view.utils as utils
 
 @rx.page(
@@ -14,6 +15,7 @@ import view.utils as utils
     description=utils.proyecto_descripcion,
     image=utils.preview,
     meta=utils.proyecto_meta,
+    on_load=PageState.cargar
 )
 
 def proyectos() -> rx.Component:
