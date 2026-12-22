@@ -23,28 +23,27 @@ def participa_info() -> rx.Component:
                   "Artistas 3D y edición",
                   "Personas con interés en Blender, efectos visuales, montaje, diseño y creación de ambientes."
             ),
-            rx.box(
-                rx.text(
-                    rx.text.strong("Transparencia: "),
-                    """
-                    la participación en esta etapa se plantea como voluntaria y 
-                    no remunerada. Las condiciones, 
-                    funciones, tiempos y necesidades se informarán claramente antes 
-                    de cualquier participación. Los menores de edad requieren las 
-                    autorizaciones y condiciones legales aplicables.
-                    """),
-                width="100%",
-                background="#F26F4E",
-                margin="20px",
-                padding="17px 19px",
-            ),
             columns={"initial": "1", "md": "3"},   # móvil: 1 columna, PC: 3
             spacing=Spacing.SMALL.value,
             width="100%",
         ),
-        rows={"initial": "1", "md": "2"},
-        align="center",
-        justify="between",
+        rx.box(
+            rx.text(
+                rx.text.strong("Transparencia: "),
+                """
+                la participación en esta etapa se plantea como voluntaria y 
+                no remunerada. Las condiciones, 
+                funciones, tiempos y necesidades se informarán claramente antes 
+                de cualquier participación. Los menores de edad requieren las 
+                autorizaciones y condiciones legales aplicables.
+                """),
+            width="100%",
+            margin_y=Size.DEFAULT.value,
+            padding="17px 19px",
+            background="#F43030",
+            border_radius="5px"
+        ),
+        columns="1",          # una sola columna que ocupa todo el ancho
         spacing=Spacing.SMALL.value,
         width="100%",     
     )
