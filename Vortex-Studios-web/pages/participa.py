@@ -6,6 +6,7 @@ from components.footer import footer
 from styles.colors import TextColor, Color
 from routers import Route
 from view.participa_info import participa_info
+from state.PageState import PageState
 import view.utils as utils
 
 @rx.page(
@@ -14,6 +15,7 @@ import view.utils as utils
     description=utils.participa_descripcion,
     image=utils.preview,
     meta=utils.participa_meta,
+    on_load=PageState.cargar
 )
 
 def participa() -> rx.Component:

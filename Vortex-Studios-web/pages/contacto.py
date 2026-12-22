@@ -6,6 +6,7 @@ from view.contacto_info import contacto_info
 from components.footer import footer
 from styles.colors import TextColor, Color
 from routers import Route
+from state.PageState import PageState
 import view.utils as utils
 
 @rx.page(
@@ -14,6 +15,7 @@ import view.utils as utils
     description=utils.contacto_descripcion,
     image=utils.preview,
     meta=utils.contacto_meta,
+    on_load=PageState.cargar
 )
 
 def contacto() -> rx.Component:

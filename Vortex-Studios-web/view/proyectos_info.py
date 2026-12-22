@@ -53,7 +53,8 @@ def proyectos_info() -> rx.Component:
                         align="start",
                         justify="start",
                 ),
-                loading=PageState.loading
+                loading=PageState.loading,
+                width="100%"
              ),
             columns={"initial": "1", "sm": "2fr 3fr"}, 
             align="center",

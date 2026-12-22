@@ -3,10 +3,18 @@ import reflex as rx
 
 
 class PageState(rx.State):
-    loading: bool = True
+    paginas_cargadas: list[str] = []      # rutas que ya cargaron en esta sesión
+
+    @rx.var
+    def loading(self) -> bool:
+        # True solo si la página actual todavía no ha cargado
+        return self.router.page.path not in self.paginas_cargadas
 
     @rx.event
     async def cargar(self):
-        self.loading = True
-        await asyncio.sleep(1.5)   # aquí iría tu carga real
-        self.loading = False
+        ruta = self.router.page.path
+        if ruta in self.paginas_cargadas:
+            return                         # ya cargó: no hace nada
+        await asyncio.sleep(1.2)           # aquí iría tu carga real
+        if ruta not in self.paginas_cargadas:
+            self.paginas_cargadas.append(ruta)

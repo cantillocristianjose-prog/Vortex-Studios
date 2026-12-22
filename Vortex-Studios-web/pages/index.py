@@ -7,6 +7,7 @@ from components.footer import footer
 from styles.colors import TextColor, Color
 from routers import Route
 import view.utils as utils
+from state.PageState import PageState
 
 @rx.page(
     route=Route.INDEX.value,
@@ -14,6 +15,7 @@ import view.utils as utils
     description=utils.index_descripcion,
     image=utils.preview,
     meta=utils.index_meta,
+    on_load=PageState.cargar
 )
 
 def index() -> rx.Component:
