@@ -43,3 +43,14 @@ participa_meta = [
 ]
 
 participa_meta.extend(_meta)
+
+#Contacto
+contacto_title = "VORTEX STUDIOS | Contacto"
+contacto_descripcion = "Informacion de los contactos"
+
+contacto_meta = [
+    {"name": "og:title", "content": contacto_title},
+    {"name": "og:description", "content": contacto_descripcion}
+]
+
+contacto_meta.extend(_meta)

@@ -55,6 +55,13 @@ BASE_STYLE = {
     }
 }
 
+text_meduin_style = dict(
+     color=TextColor.HEADER.value,
+    font_size=Size.LARGE.value,
+    font_family=Font.TITLE.value,
+    line_height="1.1",
+)
+
 text_buttom = dict(
     font_family=Font.DEFAULT.value,
 )
