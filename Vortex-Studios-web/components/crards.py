@@ -12,6 +12,6 @@ def cards(text_red:str = None, title:str=None, body:str=None) -> rx.Component:
             rx.text(body,style=styles.text_body_style)
         ),
         background="#19191e",
-        heigth="100%",
-        padding="28px"
+        height="100%", 
+        padding="28px",
     )
