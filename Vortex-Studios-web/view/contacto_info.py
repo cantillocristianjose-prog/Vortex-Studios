@@ -33,15 +33,16 @@ def contacto_info() -> rx.Component:
             
         loading_overlay(
         rx.center(
-                rx.hstack(
-                    #image="/icons/tiktok.svg",url=constants.TIKTOK_URL,alt="imagen de tik tok"
+                rx.flex(
                     boxred("/videos/casting_vortex.mp4",
-                           title="hola prueba",
-
+                           title="El APOCALIPSIS: PROTOCOLO ZERO TE ESTA BUSCANDO",
                            image="/icons/tiktok.svg",url=constants.TIKTOK_URL,alt="imagen de tik tok"
                            ),
-            
-                    link_icon("/icons/instagram.svg",constants.INSTAGRAM_URL, "imagen de instagram"),
+                    #"/icons/instagram.svg",constants.INSTAGRAM_URL, "imagen de instagram"
+                    boxred("https://www.instagram.com/vortex_studios_latam/reel/DhE-Z7eNFPd/",
+                           "CASTING ABIERTO BARRANQUILLA",
+                           image="/icons/instagram.svg",url=constants.INSTAGRAM_URL,alt="imagen de instagram",
+                           is_video=False),
                     
                     link_icon("/icons/youtube.svg",constants.YOUTUBE_URL,"imagen de youtube","5px"),
                     spacing=Spacing.VERY_BIG.value,

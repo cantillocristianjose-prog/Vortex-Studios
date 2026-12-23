@@ -12,11 +12,15 @@ def boxred(
     box_color:str = Color.BOX.value,
     border_radius_color: str = Color.PRIMARY.value,
     border_radius_box: str = "12px",
+    is_video: bool = True,
     **icon_values: LinkIconObject
 ) -> rx.Component:
     return rx.box(
         rx.vstack(
-            rx.video(src=image_1,width="100%",heigth="100%"),
+            rx.cond(is_video,
+                    rx.video(src=image_1),
+                    rx.image(src=image_1)
+            ),
             rx.separator(), 
             rx.hstack(
                 link_icon(**icon_values),
@@ -30,6 +34,8 @@ def boxred(
                 heigth="100%"
             ),
         ),
+        width="100%",
+        heigth="100%",
         background_color=box_color,
         border_color=border_radius_color,
         border_radius=border_radius_box,
