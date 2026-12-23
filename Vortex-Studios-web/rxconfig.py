@@ -6,6 +6,7 @@ config = rx.Config(
         "http://localhost:3000",
         "https://zgzqn2mv-3000.use2.devtunnels.ms",
         "https://zgzqn2mv-8000.use2.devtunnels.ms",
+        "https://vortex-studios-web-gold-panda.reflex.run"
     ],
     plugins=[
         rx.plugins.SitemapPlugin(),

@@ -7,6 +7,7 @@ from state.PageState import PageState
 from components.crards import cards
 from components.link_icon import link_icon
 from components.loading_overlay import loading_overlay
+from components.boxred import boxred
 
 def contacto_info() -> rx.Component:
     return rx.grid(
@@ -33,7 +34,12 @@ def contacto_info() -> rx.Component:
         loading_overlay(
         rx.center(
                 rx.hstack(
-                    link_icon("/icons/tiktok.svg",constants.TIKTOK_URL,"imagen de tik tok"),
+                    #image="/icons/tiktok.svg",url=constants.TIKTOK_URL,alt="imagen de tik tok"
+                    boxred("/videos/casting_vortex.mp4",
+                           title="hola prueba",
+
+                           image="/icons/tiktok.svg",url=constants.TIKTOK_URL,alt="imagen de tik tok"
+                           ),
             
                     link_icon("/icons/instagram.svg",constants.INSTAGRAM_URL, "imagen de instagram"),
                     

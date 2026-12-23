@@ -1,4 +1,4 @@
 
 python-dotenv
-pip==26.3.1
+pip
 reflex==0.12.1

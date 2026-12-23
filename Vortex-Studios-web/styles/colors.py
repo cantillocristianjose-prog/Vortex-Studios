@@ -5,6 +5,7 @@ class Color(Enum):
     SECONDARY = "#BC2323"
     BACKGROUND = "#0F0E17"
     CONTENT = "#FFFFFFFF"
+    BOX = "#19191E"
 
 class TextColor(Enum):
     HEADER = "#FFFFFF"
